@@ -1,0 +1,29 @@
+name: Add 3D preview page
+
+on:
+  push:
+    paths:
+      - '.github/workflows/add-preview.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  add-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download preview html
+        run: |
+          curl -L --fail --retry 3 -o index.html "https://aka.doubaocdn.com/s/6UKa9fVEW1"
+          ls -lh index.html
+
+      - name: Commit index.html
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "docs: add self-contained 3D preview page (index.html)"; fi
+          git push origin HEAD:main
