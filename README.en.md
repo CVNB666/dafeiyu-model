@@ -10,6 +10,7 @@
 
 ## Preview
 
+- **Live 3D preview (drag to orbit, zoom, save PNG):** <https://cvnb666.github.io/dafeiyu-model/>
 - Motion showcase: `效果图.mp4` (attached to the GitHub Release)
 - Live 3D: download `大肥鱼模型.glb` and drag it into [glTF Viewer](https://gltf-viewer.donmccurdy.com/) or Blender to orbit around it freely
 
@@ -112,6 +113,7 @@ dafeiyu-model/
 ├── README.en.md       # English documentation (this file)
 ├── LICENSE            # Full text of CC BY-NC 4.0
 ├── .gitattributes     # Git LFS rules (*.glb and other large binaries)
+├── index.html         # Single-file live 3D preview (GitHub Pages entry)
 └── .gitignore
 ```
 
