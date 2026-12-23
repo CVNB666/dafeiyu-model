@@ -10,6 +10,7 @@
 
 ## 预览
 
+- **在线 3D 预览（点击即看，可拖拽旋转 / 缩放 / 存图）**：<https://cvnb666.github.io/dafeiyu-model/>
 - 动态效果视频：`效果图.mp4`（随 Release 附件提供）
 - 实时 3D 查看：下载 `大肥鱼模型.glb` 后拖进 [glTF Viewer](https://gltf-viewer.donmccurdy.com/) 或 Blender，即可自由旋转查看
 
@@ -112,6 +113,7 @@ dafeiyu-model/
 ├── README.en.md       # English documentation
 ├── LICENSE            # CC BY-NC 4.0 协议全文
 ├── .gitattributes     # Git LFS 规则（*.glb 等二进制大文件）
+├── index.html         # 单文件在线 3D 预览（GitHub Pages 入口）
 └── .gitignore
 ```
 
