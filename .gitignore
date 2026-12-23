@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Blender 备份
+*.blend1
+*.blend2
+
+# 临时文件
+*.tmp
+*.log
